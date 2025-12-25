@@ -1,0 +1,10 @@
+Commande	Description
+ollama serve	Démarre Ollama sur votre système local.
+ollama create <new_model>	Crée un nouveau modèle à partir d’un modèle existant à des fins de personnalisation ou de formation.
+ollama show <model>	Affiche les détails d’un modèle spécifique, tels que sa configuration et sa date de sortie.
+ollama run <model>	Exécute le modèle spécifié, le rendant prêt pour l’interaction
+ollama pull <model>	Télécharge le modèle spécifié sur votre système.
+ollama list	Liste tous les modèles téléchargés.
+ollama ps	Affiche les modèles en cours d’exécution.
+ollama stop <model>	Arrête le modèle en cours d’exécution spécifié.
+ollama rm <model>	Supprime le modèle spécifié de votre système.
