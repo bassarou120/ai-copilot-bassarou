@@ -1,0 +1,66 @@
+{
+  "models": [
+    {
+      "title": "⚡ Fast Autocomplete",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:3b",
+      "apiBase": "http://localhost:11434"
+    },
+    {
+      "title": "🛠 Code Refactor Agent",
+      "provider": "ollama",
+      "model": "deepseek-coder:6.7b",
+      "apiBase": "http://localhost:11434"
+    },
+    {
+      "title": "🧠 Reasoning Model",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "apiBase": "http://localhost:11434"
+    },
+    {
+      "title": "🐞 Debug Specialist",
+      "provider": "ollama",
+      "model": "codellama:7b",
+      "apiBase": "http://localhost:11434"
+    }
+  ],
+
+  "defaultModel": "🛠 Code Refactor Agent",
+
+  "tabAutocompleteModel": {
+    "provider": "ollama",
+    "model": "qwen2.5-coder:3b",
+    "apiBase": "http://localhost:11434"
+  },
+
+  "contextProviders": [
+    { "name": "code" },
+    { "name": "diff" },
+    { "name": "terminal" },
+    { "name": "problems" },
+    { "name": "folder" }
+  ],
+
+  "tools": {
+    "readFile": true,
+    "writeFile": true,
+    "applyPatch": true
+  },
+
+  "experimental": {
+    "projectMemory": {
+      "enabled": true,
+      "provider": "chroma",
+      "apiBase": "http://localhost:8000",
+      "collection": "project_memory"
+    }
+  },
+
+  "modelRoles": {
+  "autocomplete": "⚡ Fast Autocomplete",
+  "refactor": "🛠 Code Refactor Agent",
+  "reasoning": "🧠 Reasoning Model"
+}
+
+}

@@ -674,6 +674,10 @@ Exemple :
 Toujours via SSH tunnel :
 
 ssh -L 11434:localhost:11434 -L 8000:localhost:8000 user@IP_VPS
+
+
+
+
 🚀 CE QUE TU AS MAINTENANT
 ✔ Copilot-like
 ✔ Cursor-like
